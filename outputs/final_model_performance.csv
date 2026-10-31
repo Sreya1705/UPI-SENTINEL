@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,PR-AUC
+Logistic Regression,0.99752,0.0,0.0,0.0,0.0018117971056117606

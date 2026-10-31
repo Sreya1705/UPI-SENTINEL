@@ -1,0 +1,8 @@
+Metric,Value
+Project,UPI Sentinel - Intelligent Digital Payment Fraud Detection
+Dataset Transactions,250000
+Training Transactions,200000
+Testing Transactions,50000
+Actual Fraud Cases in Test Set,96
+Predicted Fraud Cases at 0.5 Threshold,28
+Saved Model,c:\Users\HP\Downloads\UPI-Fraud-Detection-Starter\models\upi_fraud_logistic_regression.pkl
