@@ -227,10 +227,6 @@ These files can be used to review the measured results and compare detection app
 **Category:** Machine Learning | Financial Technology | Fraud Analytics  
 **Project Type:** Hackathon Project
 
-**Developer:** Chetan Kalagarla
-
-- [GitHub Profile](https://github.com/ChetanKalagarla)
-- [Project Repository](https://github.com/ChetanKalagarla/Batch14_2026-10-31_Manthan-Hackathon_UPI-Sentinel-Intelligent-Digital-Payment-Fraud-Detection)
 
 ---
 
