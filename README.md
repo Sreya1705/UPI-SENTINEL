@@ -225,7 +225,7 @@ These files can be used to review the measured results and compare detection app
 
 **Project:** UPI Sentinel — Intelligent Digital Payment Fraud Detection  
 **Category:** Machine Learning | Financial Technology | Fraud Analytics  
-**Project Type:** Hackathon Project
+
 
 
 ---
