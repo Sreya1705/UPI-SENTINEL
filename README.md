@@ -149,7 +149,7 @@ UPI-Sentinel/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ChetanKalagarla/Batch14_2026-10-31_Manthan-Hackathon_UPI-Sentinel-Intelligent-Digital-Payment-Fraud-Detection.git
+git clone https://github.com/Sreya1705/UPI-SENTINEL.git
 ```
 
 ### 2. Open the Project Folder
